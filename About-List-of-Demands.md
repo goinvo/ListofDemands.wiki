@@ -4,3 +4,7 @@ Design by Sharon Lee, Craig McGinley, Harry Sleeper, and Juhan Sonin
 
 Engineered by Craig McGinley and Rob Sterner
 
+Provide feedback by emailing demandfeedback@goinvo.com .
+
+Alpha version launched Tuesday 15.May.18.
+
