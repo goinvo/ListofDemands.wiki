@@ -1,4 +1,4 @@
-_# “A demand is a request to solve a problem that, by all rights, should not exist”._
+# _“A demand is a request to solve a problem that, by all rights, should not exist”._
 
 This is an open source platform, licensed under Apache 2.0, for gathering your demands... for your town, for your state, for your country.
 
