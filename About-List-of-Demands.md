@@ -1,4 +1,4 @@
-This is an open source platform for gathering your demands... for your town, for your state, for your country.
+This is an open source platform, licensed under Apache 2.0, for gathering your demands... for your town, for your state, for your country.
 
 Design by Sharon Lee, Craig McGinley, Harry Sleeper, Eric Benoit, and Juhan Sonin.
 
