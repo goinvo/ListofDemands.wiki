@@ -1,10 +1,10 @@
-This is an open source platform for gathering your demands, for your town, for your state, for you country.
+This is an open source platform for gathering your demands... for your town, for your state, for your country.
 
-Design by Sharon Lee, Craig McGinley, Harry Sleeper, and Juhan Sonin
+Design by Sharon Lee, Craig McGinley, Harry Sleeper, Eric Benoit, and Juhan Sonin.
 
-Engineered by Craig McGinley and Rob Sterner
+Engineered by Craig McGinley and Rob Sterner.
 
-Provide feedback by emailing demandfeedback@goinvo.com .
+Provide feedback by emailing demandfeedback@goinvo.com.
 
-Alpha version launched Tuesday 15.May.18.
+Alpha version launched Friday 18.May.18.
 
